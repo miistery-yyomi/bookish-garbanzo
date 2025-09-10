@@ -1,0 +1,3 @@
+local j = "hi"
+
+print(j)
